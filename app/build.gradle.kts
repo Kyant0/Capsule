@@ -6,14 +6,16 @@ plugins {
 android {
     namespace = "com.kyant.capsule.demo"
     compileSdk {
-        version = release(36)
+        version = release(37) {
+            minorApiLevel = 2
+        }
     }
-    buildToolsVersion = "36.1.0"
+    buildToolsVersion = "37.0.0"
 
     defaultConfig {
         applicationId = "com.kyant.capsule.demo"
-        minSdk = 23
-        targetSdk = 36
+        minSdk = 24
+        targetSdk = 37
         versionCode = 1
         versionName = "1.0.0"
     }
@@ -28,6 +30,10 @@ android {
     }
     buildFeatures {
         compose = true
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_11
+        targetCompatibility = JavaVersion.VERSION_11
     }
     packaging {
         resources {
@@ -53,10 +59,6 @@ android {
     lint {
         checkReleaseBuilds = false
     }
-}
-
-kotlin {
-    jvmToolchain(21)
 }
 
 dependencies {

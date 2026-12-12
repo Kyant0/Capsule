@@ -1,5 +1,7 @@
 # Capsule
 
+⚠️ Use [Shapes](https://github.com/Kyant0/Shapes) library instead.
+
 Capsule is a Jetpack Compose library that creates **G2 continuous** rounded rectangles.
 
 ![Different types of rounded rectangles](docs/rounded_rectangles.png)
@@ -65,14 +67,3 @@ The following parameters are supported by `G2ContinuityProfile`:
 
 **Note:** It guarantees G1 continuity at least. Only if the Bezier curvature scale equals the arc curvature scale,
 it will have exact G2 continuity.
-
-## Tips
-
-### Performance
-
-Drawing cubic Bézier curves on Android performs poorly. However, the Capsule library uses a very efficient method to
-calculate the control points, achieving optimal theoretical performance.
-
-When the shape area is large (almost fullscreen) and the corner radius is constantly changing, performance may decrease.
-Use `animatedShape.copy(continuity = G1Continuity)` to temporarily disable corner smoothing during the
-animation.

@@ -1,9 +1,9 @@
 [versions]
-agp = "9.0.0"
-kotlin = "2.3.0"
+agp = "9.5.3"
+kotlin = "2.5.0"
 
-activity = "1.12.2"
-compose = "1.10.1"
+activity = "1.13.0"
+compose = "1.13.1"
 
 [libraries]
 androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activity" }
